@@ -9,7 +9,7 @@ This repository contains the numerical checks for Figures 5 and 6, the one-audit
 Use Linux with Bash, Python 3.12, g++, GNU coreutils, grep, sed, awk and cmp. On Debian or Ubuntu, the compiler and command-line utilities are available in `build-essential coreutils grep sed gawk diffutils`. The tested environment used Python 3.12.14 and g++ 14.2. Python packages are pinned in [requirements.txt](requirements.txt).
 
 ```sh
-git clone --branch v1.0.0 https://github.com/Cyh1368/evaluation-ambiguity.git
+git clone --branch v1.0.1 https://github.com/Cyh1368/evaluation-ambiguity.git
 cd evaluation-ambiguity
 python3 -m venv .venv
 source .venv/bin/activate
@@ -47,3 +47,7 @@ latexmk -pdf -halt-on-error figures.tex
 ```
 
 The two-page `figures.pdf` contains Figures 5 and 6 and the S1 table. TeX is optional for the numerical checks.
+
+## License
+
+The [MIT License](LICENSE) covers the verification and figure-rendering code, including the identical code in v1.0.0. The numerical data and mathematical derivations are outside the scope of this license.
