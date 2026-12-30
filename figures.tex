@@ -1,0 +1,30 @@
+% Standalone rendering of the manuscript panels and the S1 budget table.
+\documentclass[11pt,onecolumn]{article}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz,caption}
+\usepackage[expansion=false]{microtype}
+\usepackage[skip=4pt plus 1pt minus 1pt]{parskip}
+\captionsetup{font=small,labelfont=bf,margin=0.035\linewidth}
+\renewcommand{\arraystretch}{1.15}
+\definecolor{mytheorem}{RGB}{51,102,204}
+\definecolor{sea}{HTML}{00696D}
+\definecolor{rust}{HTML}{9C3D12}
+\definecolor{ink}{HTML}{193049}
+\definecolor{muted}{HTML}{495F72}
+\definecolor{rulegray}{HTML}{CDD9E2}
+\tikzset{atlas/.style={x=1pt,y=-1pt,font=\sffamily\footnotesize,text=ink,
+  every node/.style={inner sep=0.8pt},line cap=round}}
+% The caption cites Theorem 3.1 in the paper.
+\newlabel{th:many}{{3.1}{}}
+\begin{document}
+\setcounter{figure}{4}
+\input{figures/scaling}
+\clearpage
+\input{figures/correction}
+\bigskip
+\section*{Supplement S1. Audits needed for 80\% interception}
+The two rows differ in when the supervisor learns how informative later
+scores will be. Entries give optimal interception probabilities for a
+constructed run of 5,000 actions with one uniformly placed harm.
+\input{figures/budget}
+\end{document}
